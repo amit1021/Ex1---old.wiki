@@ -11,7 +11,7 @@ this class implements complex_function class.
 * double f(double x): calculat the value of complex function with x.
 * String toString(): print the function as the shape Operation(function left, function right).
 * function copy(): clone this complex function to a new cumplex function.
-* equals(Object obj): we can't comper  two complex function, so we take some value of X  x value =  -3, -1, 0, 1, 2, 4.2, 3.2, 7, 4, 10, 1.4) and check if this two complex function are equals in all the value. if they are --> return true.
+* equals(Object obj): we can't comper  two complex function, so we take some value of X  (x value =  -3, -1, 0, 1, 2, 4.2, 3.2, 7, 4, 10, 1.4) and check if this two complex function are equals in all the value. if they are --> return true.
 * void plus(function f1): add to this complex function, the f1 function.
 * void mul(function f1): multiply this complex function,with the f1 function.
 * void div(function f1): divide this complex function,with the f1 function.
